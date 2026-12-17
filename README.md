@@ -31,10 +31,10 @@
    ```
 
 2. **Configura il progetto**:
-   - Aggiungi `CLIENT_ID` e `CLIENT_SECRET` forniti da GitHub nel file `LoginActivity.kt`:
-     ```kotlin
-     private val CLIENT_ID = "your_client_id"
-     private val CLIENT_SECRET = "your_client_secret"
+   - Inserisci il tuo `CLIENT_ID` in `LoginActivity.kt`.
+   - Aggiungi il client secret in `local.properties` (file escluso da Git, da non pubblicare):
+     ```properties
+     github.clientSecret=your_client_secret
      ```
 
 3. **Avvia il progetto**:
