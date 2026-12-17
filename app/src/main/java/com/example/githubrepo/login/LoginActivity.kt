@@ -20,6 +20,7 @@ import android.widget.Button
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.example.githubrepo.main.MainActivity
+import com.example.githubrepo.BuildConfig
 import com.example.githubrepo.R
 import okhttp3.ResponseBody
 import retrofit2.Call
@@ -30,7 +31,7 @@ import retrofit2.Retrofit
 class LoginActivity : AppCompatActivity() {
 
     private val CLIENT_ID = "Ov23litGyvF9SLS12cOe" // ID del client GitHub
-    private val CLIENT_SECRET = "c5ee7df9a526949b28dd6fd147bfec386e39ee10" // Secret del client GitHub
+    private val CLIENT_SECRET = BuildConfig.GITHUB_CLIENT_SECRET // Secret del client GitHub
     private val REDIRECT_URI = "myapp://callback" // URI di reindirizzamento definito
     private val AUTH_URL = "https://github.com/login/oauth/authorize" // URL per autorizzazione
 
